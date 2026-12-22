@@ -1,0 +1,13 @@
+{
+  "sites": [],
+  "lives": [
+    {
+      "name": "我的直播(分组)",
+      "url": "https://raw.githubusercontent.com/PJ1441/my-iptv/main/ysc_live.txt"
+    },
+    {
+      "name": "我的直播(通用)",
+      "url": "https://raw.githubusercontent.com/PJ1441/my-iptv/main/live.m3u"
+    }
+  ]
+}
